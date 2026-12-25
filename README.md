@@ -10,7 +10,11 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npm install
    ```
 
-2. Start the app
+2. Configure Supabase by copying `.env.example` to `.env` and filling in the project URL and publishable key from your Supabase project.
+
+   Expo only exposes variables prefixed with `EXPO_PUBLIC_` to the app bundle. These values are public client configuration; never put a Supabase secret/service-role key here.
+
+3. Start the app
 
    ```bash
    npx expo start
@@ -23,7 +27,7 @@ In the output, you'll find options to open the app in a
 - [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
 - [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
 ## Get a fresh project
 
